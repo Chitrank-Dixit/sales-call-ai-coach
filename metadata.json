@@ -1,0 +1,5 @@
+{
+  "name": "Sales Call AI Coach",
+  "description": "An AI-powered sales coaching intelligence platform. Upload a sales call audio file to receive a diarized transcript, sentiment analysis graph, and a detailed coaching card with feedback.",
+  "requestFramePermissions": []
+}
